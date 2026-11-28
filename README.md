@@ -1,81 +1,107 @@
 <h1 align="center">Madire Shiva Reddy</h1>
 
 <p align="center">
-  <b>Backend Developer · Systems Programmer </b><br/>
-  B.Tech Computer Science · IIIT Bangalore
+  <b>Backend Development · Distributed Systems · Systems Programming</b><br/>
+  B.Tech in Computer Science and Engineering · IIIT Bangalore
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/madire-shiva-reddy-40b544312">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  <a href="https://linkedin.com/in/madire-shiva-reddy">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:shivareddy2511@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+  <a href="mailto:shivacp25@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Shiva0025">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Shiva0025&style=flat-square&color=blue" alt="profile views"/>
 </p>
-
----
 
 ## About Me
 
-I'm a Computer Science undergraduate at IIIT Bangalore with a strong interest in backend systems, low-level programming, and scalable software design. I enjoy building reliable, efficient systems from the ground up — from database-backed Java applications to systems tools in C.
+I'm a Computer Science undergraduate at IIIT Bangalore. I build backend applications and systems projects, with a particular interest in concurrency, distributed storage, and how services behave when things fail.
 
-Currently focused on deepening my understanding of distributed systems, database internals, and system design patterns.
+My work includes Java and Spring Boot APIs, a distributed resource-matching platform in Python, a tracing system built with C and POSIX APIs, and real-time telemetry applications. I also explore machine learning and optimization through coursework and projects.
 
----
+Previously, I was an SRIP Research Intern at IIIT Bangalore's Graph Computational Lab, working with Prof. Pradeesha Ashok on algorithmic techniques for NP-hard optimization problems.
 
 ## Technical Skills
 
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-007396?style=flat-square&logo=java&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Concepts**
-
-`Data Structures & Algorithms` · `Database Design` · `Transaction Management` · `File Systems` · `OOP` · `Concurrency`
-
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, Python, C, C++, SQL, TypeScript |
+| Backend | Spring Boot, Spring Security, FastAPI, Flask, Node.js, Express, REST APIs |
+| Databases & Messaging | MySQL, MongoDB, SQLite, JDBC, RabbitMQ |
+| Infrastructure & Observability | Docker, Kubernetes, Git, Linux, Prometheus, Grafana |
+| Systems | POSIX threads, TCP sockets, IPC, synchronization, file locking |
+| Web & Real-Time | React, Socket.IO |
+| ML & Data | NumPy, pandas, scikit-learn, regression, model evaluation |
+| Security | JWT authentication, role-based access control |
 
 ## Featured Projects
 
-### [Mini_Shop_cart](https://github.com/Shiva0025/Mini_Shop_cart) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-> Java-based shopping cart system with JDBC integration, concurrent transaction handling, and database-level locking to ensure data consistency under concurrent access.
+### [Emergency Response Matching](https://github.com/Shiva0025/Emergency-Response-Matching)
 
-### [Serveez](https://github.com/Shiva0025/Serveez) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-> Team-built local services marketplace platform. Designed and implemented core backend modules with structured data flow and service-layer separation.
+**Python · FastAPI · RabbitMQ · Docker · Kubernetes**
 
-### [Distributed-Tracer](https://github.com/Shiva0025/Distributed-Tracer) &nbsp; ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-> A distributed tracing tool built in C for tracking request flows across service boundaries — useful for debugging latency and failures in multi-component systems.
+A distributed platform that matches emergency requests with available resources, volunteers, and NGOs.
 
-### [C_Project — Railway Booking System](https://github.com/Shiva0025/C_Project) &nbsp; ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-> Menu-driven console application for railway ticket management. Implements structured programming patterns with file-based persistence for booking and cancellation records.
+- Custom key-value storage with three shards and two replicas per shard, heartbeat failure detection, and replica recovery.
+- Asynchronous matching through RabbitMQ, with retries and compare-and-set resource allocation to handle concurrent requests.
+- Kubernetes deployment with queue-based autoscaling and monitoring through Prometheus and Grafana.
 
----
+### [Serveez — Local Services Marketplace](https://github.com/Shiva0025/Serveez)
 
-## Areas of Interest
+**Java · Spring Boot · Spring Security · MongoDB**
 
-- Backend Architecture & API Design
-- Distributed Systems & Scalability
-- Database Internals & Query Optimization
-- Low-Level Systems & Memory Management
-- Competitive Programming & Algorithmic Problem Solving
+A team-built marketplace connecting customers with local service providers. My work focused on backend functionality.
 
----
+- Booking lifecycle management, from pending requests through confirmation, completion, or cancellation.
+- JWT authentication and role-based access for customers, providers, and administrators.
+- Service listings, file uploads, and indexed database queries.
 
+### [Distributed Tracer](https://github.com/Shiva0025/Distributed-Tracer)
 
-> *"First, solve the problem. Then, write the code."* — John Johnson
+**C · POSIX Threads · TCP Sockets · IPC**
 
-📍 Telangana, India &nbsp;|&nbsp; 💼 Open to internships and backend engineering roles
+A distributed tracing platform built with POSIX APIs and the C standard library to collect request spans and monitor service health.
+
+- Concurrent TCP collector with semaphore-bounded threads and mutex-protected shared state.
+- Asynchronous alerts through named pipes, with `select()`-based I/O multiplexing.
+- Persistent trace logs protected by `fcntl` file locking, plus terminal tools for monitoring and administration.
+
+### [ColdGuard — Real-Time Cold-Chain Telemetry](https://github.com/Shiva0025/ColdGuard)
+
+**TypeScript · React · Node.js · Express · MongoDB · Socket.IO**
+
+A real-time dashboard for a simulated fleet of refrigerated shipments, with live telemetry, incident investigation, and interactive recovery controls.
+
+- Temperature alerts, heat-exposure tracking, and incident replay from stored readings.
+- Network-failure simulation with buffered delivery, reconnect catch-up, and duplicate handling.
+- Phone-based fleet participation and tamper-evident evidence reports using SHA-256 hash chains.
+
+## More Projects
+
+| Project | Focus |
+| --- | --- |
+| [Mini Shop Cart](https://github.com/Shiva0025/Mini_Shop_cart) | Java and MySQL CLI application with JDBC, cart management, role-based access, and transaction locking. |
+| [IPL Fantasy Team Recommendation](https://github.com/Shiva0025/Recommand-System-using-for-ipl) | Player-performance prediction and constrained team selection using machine learning and linear programming. |
+| [Polynomial Regression](https://github.com/Shiva0025/ML-prediction-using-polynoimal-regression) | Regression pipelines for steam turbine optimization and thermal reservoir mapping, with regularization and cross-validation. |
+| [Railway Booking System](https://github.com/Shiva0025/C_Project) | C console application for ticket booking and cancellation with file-based persistence. |
+
+## Research Experience
+
+**Research Intern — SRIP**  
+IIIT Bangalore · Graph Computational Lab · June–July 2026  
+Supervisor: **Prof. Pradeesha Ashok**
+
+- Studied parameterized and exact algorithms for NP-hard optimization problems.
+- Explored fixed-parameter tractability and kernelization techniques.
+- Conducted literature surveys, theoretical analyses, and experimental comparisons of graph algorithms.
+
+## Beyond Code
+
+I'm a core member of the Pioneers Mathematics Club at IIIT Bangalore, where I help organize mathematics events, and a member of the institute's Food Committee.
+
+**Open to internships and backend engineering opportunities.**  
+Reach me at [shivacp25@gmail.com](mailto:shivacp25@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/madire-shiva-reddy).
